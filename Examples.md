@@ -8,7 +8,7 @@ public interface IPrintable
 {
 }
 
-[BeaKona.AutoAs]
+[BeaKona.GenerateAutoAs]
 public partial class Person : IPrintable
 {
 }
@@ -33,7 +33,7 @@ internal interface IPrintable
 {
 }
 
-[BeaKona.AutoAs]
+[BeaKona.GenerateAutoAs]
 public partial class Person : IPrintable
 {
 }
@@ -62,7 +62,7 @@ public interface IPrintable : IBase
 {
 }
 
-[BeaKona.AutoAs(EntireInterfaceHierarchy = true)]
+[BeaKona.GenerateAutoAs(EntireInterfaceHierarchy = true)]
 public partial class Person : IPrintable
 {
 }
@@ -88,7 +88,7 @@ public interface IPrintable
 {
 }
 
-[BeaKona.AutoAs(SkipSystemInterfaces = true)]
+[BeaKona.GenerateAutoAs(SkipSystemInterfaces = true)]
 public partial class Person : IPrintable, IEnumerable
 {
 }
