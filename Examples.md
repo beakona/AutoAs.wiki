@@ -24,7 +24,7 @@ partial class Person
 ```
 <br>
 
-## Internal interface
+## Method accessibility
 
 Manually written source:
 
@@ -49,7 +49,7 @@ partial class Person
 ```
 <br>
 
-## More interfaces
+## Interface hierarchy
 
 Manually written source:
 
@@ -79,7 +79,7 @@ partial class Person
 ```
 <br>
 
-## Skip system interfaces
+## Omit System.* interfaces
 
 Manually written source:
 
